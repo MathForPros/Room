@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <title>Ohr — The Room</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>:root{--fg:#f1ece4;--dim:#f1ece49e;--accent:#f2c07a}html,body{height:100%;color:var(--fg);background:#050505;margin:0;font-family:Segoe UI,system-ui,-apple-system,Noto Sans Hebrew,sans-serif;overflow:hidden}canvas#view{width:100vw;height:100vh;display:block;position:fixed;inset:0}#loader{z-index:10;background:radial-gradient(at 50% 60%,#1a1611 0%,#050505 70%);flex-direction:column;justify-content:center;align-items:center;transition:opacity .8s;display:flex;position:fixed;inset:0}#loader.hidden{opacity:0;pointer-events:none}.brand{letter-spacing:.5em;direction:ltr;align-items:center;gap:12px;font-size:13px;font-weight:600;display:flex}.brand i{background:var(--accent);width:9px;height:9px;box-shadow:0 0 18px var(--accent);border-radius:50%;display:inline-block}.bar{background:#ffffff1f;width:180px;height:1px;margin:18px 0 12px;overflow:hidden}.bar>div{background:var(--accent);width:0%;height:100%;transition:width .25s}#status{color:var(--dim);direction:ltr;font-family:ui-monospace,Consolas,monospace;font-size:12px}#enter{background:var(--fg);color:#111;cursor:pointer;border:0;border-radius:999px;margin-top:28px;padding:11px 26px;font-size:15px;display:none}#hud{pointer-events:none;z-index:5;position:fixed;inset:0}#crosshair{background:#ffffffbf;border-radius:50%;width:4px;height:4px;margin:-2px;position:absolute;top:50%;left:50%;box-shadow:0 0 3px #0009}#hint{opacity:0;white-space:nowrap;background:#00000073;border-radius:6px;padding:5px 11px;font-size:13px;transition:opacity .2s;position:absolute;top:calc(50% + 26px);left:50%;transform:translate(-50%)}#hint b{color:var(--accent)}#help{color:var(--dim);font-size:12px;line-height:1.7;position:absolute;bottom:18px;right:22px}#help b{color:var(--fg);direction:ltr;min-width:46px;font-weight:600;display:inline-block}#title{direction:ltr;position:absolute;bottom:18px;left:22px}#title h1{letter-spacing:.02em;margin:0;font-size:22px;font-weight:500}#title small{letter-spacing:.3em;color:var(--dim);font-size:10px}#stats{color:var(--dim);direction:ltr;font:11px ui-monospace,Consolas,monospace;display:none;position:absolute;top:10px;left:12px}#panel{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);z-index:6;background:#0c0c0cd1;border:1px solid #ffffff14;border-radius:12px;width:290px;padding:14px 16px;font-size:13px;display:none;position:fixed;top:16px;right:16px}#panel h3{letter-spacing:.08em;color:var(--accent);margin:0 0 10px;font-size:13px;font-weight:600}#panel label{justify-content:space-between;align-items:center;gap:10px;margin:8px 0;display:flex}#panel input[type=range]{direction:ltr;width:140px}#panel .row{flex-wrap:wrap;gap:6px;margin-top:6px;display:flex}#panel button{color:var(--fg);cursor:pointer;background:#ffffff14;border:1px solid #ffffff1f;border-radius:7px;padding:5px 10px;font-size:12px}#panel button.on{background:var(--accent);color:#111}body.shot #hud,body.shot #panel{display:none!important}</style>
+  <script type="module" crossorigin src="/assets/main-DFcIgMcO.js"></script>
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <div id="loader">
+    <div class="brand"><i></i>OHR</div>
+    <div class="bar"><div id="progress"></div></div>
+    <div id="status">Loading</div>
+    <button id="enter">כניסה לחדר</button>
+  </div>
+  <div id="hud">
+    <div id="crosshair"></div>
+    <div id="hint"></div>
+    <div id="title"><h1>The Room</h1><small>OHR ENGINE</small></div>
+    <div id="help">
+      <div><b>WASD</b> הליכה &nbsp; <b>Shift</b> מהר &nbsp; <b>C</b> כריעה</div>
+      <div><b>E</b> פעולה &nbsp; <b>F</b> פנס &nbsp; <b>L</b> תאורה &nbsp; <b>Esc</b> הגדרות</div>
+    </div>
+    <div id="stats"></div>
+  </div>
+  <div id="panel">
+    <h3>הגדרות</h3>
+    <label>שעה ביום <span id="tod-label" style="direction:ltr;color:var(--dim);font-size:12px;margin-inline-start:auto"></span><input id="tod" type="range" min="0" max="2" step="0.01" value="0" /></label>
+    <label>חשיפה <input id="exposure" type="range" min="-2" max="2" step="0.05" value="0" /></label>
+    <div class="row">
+      <button id="b-light">אור תקרה</button>
+      <button id="b-flash">פנס</button>
+      <button id="b-ssao" class="on">SSAO</button>
+      <button id="b-refl" class="on">השתקפויות</button>
+      <button id="b-vol" class="on">קרני אור</button>
+      <button id="b-bloom" class="on">Bloom</button>
+      <button id="b-stats">נתונים</button>
+    </div>
+    <div class="row" style="margin-top:12px"><button id="b-resume">חזרה לחדר</button></div>
+  </div>
+</body>
+</html>

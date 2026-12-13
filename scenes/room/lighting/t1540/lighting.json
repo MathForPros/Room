@@ -1,0 +1,36 @@
+{
+  "lightmap": {
+    "width": 2048,
+    "height": 2048
+  },
+  "groups": [
+    {
+      "name": "sun_sky",
+      "lightmap": "lightmap.hdr"
+    },
+    {
+      "name": "ceiling",
+      "lightmap": "lightmap_g1.hdr"
+    },
+    {
+      "name": "tv",
+      "lightmap": "lightmap_g2.hdr"
+    }
+  ],
+  "probes": "probes.bin",
+  "direction": "lightmap_dir.png",
+  "sceneId": "67644817ff4a3a81",
+  "bakedAt": "2026-12-12T22:08:31.775Z",
+  "settings": {
+    "samplesPerTexel": 1024,
+    "maxBounces": 5,
+    "probeSamples": 4096,
+    "seed": 1,
+    "denoise": true,
+    "denoiseIterations": 5,
+    "clamp": 32,
+    "edgeFactor": 4,
+    "threads": 28,
+    "quick": false
+  }
+}

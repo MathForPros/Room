@@ -1,0 +1,712 @@
+{
+ "sets": {
+  "fabric_grid": {
+   "size": [
+    2048,
+    2048
+   ],
+   "tileable": true,
+   "avgAlbedoLinear": [
+    0.7485,
+    0.7511,
+    0.7309
+   ]
+  },
+  "fabric_navy": {
+   "size": [
+    2048,
+    2048
+   ],
+   "tileable": true,
+   "avgAlbedoLinear": [
+    0.0119,
+    0.0181,
+    0.0603
+   ]
+  },
+  "fabric_blue_stripe": {
+   "size": [
+    2048,
+    2048
+   ],
+   "tileable": true,
+   "avgAlbedoLinear": [
+    0.4,
+    0.5565,
+    0.7235
+   ]
+  },
+  "fabric_cushion": {
+   "size": [
+    2048,
+    2048
+   ],
+   "tileable": true,
+   "avgAlbedoLinear": [
+    0.267,
+    0.2897,
+    0.2314
+   ]
+  },
+  "fabric_blanket_white": {
+   "size": [
+    2048,
+    2048
+   ],
+   "tileable": true,
+   "avgAlbedoLinear": [
+    0.7527,
+    0.7475,
+    0.7232
+   ]
+  },
+  "palm_trunk": {
+   "size": [
+    2048,
+    2048
+   ],
+   "tileable": true,
+   "avgAlbedoLinear": [
+    0.0991,
+    0.0623,
+    0.0371
+   ]
+  },
+  "marble_tile_a": {
+   "size": [
+    1024,
+    2048
+   ],
+   "tileable": false,
+   "avgAlbedoLinear": [
+    0.85,
+    0.85,
+    0.85
+   ]
+  },
+  "marble_tile_b": {
+   "size": [
+    1024,
+    2048
+   ],
+   "tileable": false,
+   "avgAlbedoLinear": [
+    0.8712,
+    0.8712,
+    0.8711
+   ]
+  },
+  "marble_tile_c": {
+   "size": [
+    1024,
+    2048
+   ],
+   "tileable": false,
+   "avgAlbedoLinear": [
+    0.7685,
+    0.7686,
+    0.7681
+   ]
+  },
+  "wall_paint": {
+   "size": [
+    2048,
+    2048
+   ],
+   "tileable": true,
+   "avgAlbedoLinear": [
+    0.8187,
+    0.7691,
+    0.736
+   ]
+  },
+  "wood_whitewash": {
+   "size": [
+    2048,
+    2048
+   ],
+   "tileable": true,
+   "avgAlbedoLinear": [
+    0.5952,
+    0.5861,
+    0.5387
+   ]
+  },
+  "wood_oak_light": {
+   "size": [
+    2048,
+    2048
+   ],
+   "tileable": true,
+   "avgAlbedoLinear": [
+    0.388,
+    0.3005,
+    0.2168
+   ]
+  },
+  "velvet_blue": {
+   "size": [
+    2048,
+    2048
+   ],
+   "tileable": true,
+   "avgAlbedoLinear": [
+    0.0026,
+    0.011,
+    0.183
+   ]
+  },
+  "velvet_champagne": {
+   "size": [
+    2048,
+    2048
+   ],
+   "tileable": true,
+   "avgAlbedoLinear": [
+    0.3378,
+    0.2559,
+    0.1927
+   ]
+  },
+  "fabric_floral": {
+   "size": [
+    2048,
+    2048
+   ],
+   "tileable": true,
+   "avgAlbedoLinear": [
+    0.5956,
+    0.6007,
+    0.6
+   ]
+  },
+  "stone_jerusalem": {
+   "size": [
+    2048,
+    2048
+   ],
+   "tileable": true,
+   "avgAlbedoLinear": [
+    0.7091,
+    0.5174,
+    0.4202
+   ]
+  },
+  "paving": {
+   "size": [
+    2048,
+    2048
+   ],
+   "tileable": true,
+   "avgAlbedoLinear": [
+    0.6024,
+    0.498,
+    0.3771
+   ]
+  },
+  "building_facade": {
+   "size": [
+    2048,
+    1366
+   ],
+   "tileable": true,
+   "avgAlbedoLinear": [
+    0.3901,
+    0.3209,
+    0.2894
+   ]
+  },
+  "rug_damask": {
+   "size": [
+    1448,
+    2048
+   ],
+   "tileable": false,
+   "avgAlbedoLinear": [
+    0.2322,
+    0.2165,
+    0.2019
+   ]
+  },
+  "ceramic_crackle": {
+   "size": [
+    1024,
+    1024
+   ],
+   "tileable": true,
+   "avgAlbedoLinear": [
+    0.7601,
+    0.7171,
+    0.6094
+   ]
+  }
+ },
+ "decals": {
+  "print_canvas": {
+   "size": [
+    2048,
+    2028
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.3866,
+    0.3573,
+    0.3856
+   ],
+   "path": "private/print_canvas.webp",
+   "private": true
+  },
+  "poster_invitation": {
+   "size": [
+    1387,
+    2048
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.3782,
+    0.4006,
+    0.5619
+   ],
+   "path": "private/poster_invitation.webp",
+   "private": true
+  },
+  "poster_heroes": {
+   "size": [
+    1536,
+    1024
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.5235,
+    0.5291,
+    0.5374
+   ],
+   "path": "private/poster_heroes.webp",
+   "private": true
+  },
+  "poster_retro_game": {
+   "size": [
+    1228,
+    1536
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.3543,
+    0.3441,
+    0.3896
+   ],
+   "path": "private/poster_retro_game.webp",
+   "private": true
+  },
+  "paris_box_print": {
+   "size": [
+    1280,
+    960
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.3366,
+    0.2431,
+    0.2196
+   ],
+   "path": "private/paris_box_print.webp",
+   "private": true
+  },
+  "photo_frame_a": {
+   "size": [
+    1448,
+    977
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.4968,
+    0.4692,
+    0.3975
+   ],
+   "path": "private/photo_frame_a.webp",
+   "private": true
+  },
+  "photo_frame_b": {
+   "size": [
+    1133,
+    1448
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.4662,
+    0.4472,
+    0.3635
+   ],
+   "path": "private/photo_frame_b.webp",
+   "private": true
+  },
+  "poster_lamb": {
+   "size": [
+    1432,
+    2048
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.5012,
+    0.5016,
+    0.475
+   ],
+   "path": "private/poster_lamb.webp",
+   "private": true
+  },
+  "door_poster": {
+   "size": [
+    1200,
+    1267
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.3927,
+    0.4112,
+    0.4863
+   ],
+   "path": "private/door_poster.webp",
+   "private": true
+  },
+  "palm_leaf": {
+   "size": [
+    933,
+    1344
+   ],
+   "hasAlpha": true,
+   "avgAlbedoLinear": [
+    0.0663,
+    0.1373,
+    0.0084
+   ]
+  },
+  "shrub_leaves": {
+   "size": [
+    1230,
+    1204
+   ],
+   "hasAlpha": true,
+   "avgAlbedoLinear": [
+    0.1141,
+    0.2718,
+    0.0365
+   ]
+  },
+  "wall_scuffs": {
+   "size": [
+    1254,
+    1254
+   ],
+   "hasAlpha": true,
+   "avgAlbedoLinear": [
+    0.0762,
+    0.0684,
+    0.0617
+   ]
+  },
+  "photo_small_1": {
+   "size": [
+    1200,
+    782
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.3776,
+    0.3011,
+    0.2912
+   ],
+   "path": "private/photo_small_1.webp",
+   "private": true
+  },
+  "photo_small_2": {
+   "size": [
+    783,
+    1024
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.2531,
+    0.2172,
+    0.2238
+   ],
+   "path": "private/photo_small_2.webp",
+   "private": true
+  },
+  "photo_small_3": {
+   "size": [
+    1024,
+    768
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.4814,
+    0.4694,
+    0.4571
+   ],
+   "path": "private/photo_small_3.webp",
+   "private": true
+  },
+  "photo_small_4": {
+   "size": [
+    720,
+    518
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.2701,
+    0.2773,
+    0.2539
+   ],
+   "path": "private/photo_small_4.webp",
+   "private": true
+  },
+  "spines_books": {
+   "size": [
+    1536,
+    1536
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.2621,
+    0.1722,
+    0.1381
+   ]
+  },
+  "spines_vhs": {
+   "size": [
+    1536,
+    1536
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.3459,
+    0.3198,
+    0.2966
+   ]
+  },
+  "notebook_page": {
+   "size": [
+    1024,
+    1448
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.8702,
+    0.8643,
+    0.8559
+   ]
+  },
+  "note_hebrew": {
+   "size": [
+    1400,
+    980
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.772,
+    0.7741,
+    0.774
+   ],
+   "path": "private/note_hebrew.webp",
+   "private": true
+  },
+  "sticker_hebrew": {
+   "size": [
+    1024,
+    530
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.6472,
+    0.6456,
+    0.6985
+   ],
+   "path": "private/sticker_hebrew.webp",
+   "private": true
+  },
+  "sketch_drawing": {
+   "size": [
+    786,
+    1024
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.7109,
+    0.7233,
+    0.696
+   ],
+   "path": "private/sketch_drawing.webp",
+   "private": true
+  },
+  "dc_badge": {
+   "size": [
+    1024,
+    768
+   ],
+   "hasAlpha": true,
+   "avgAlbedoLinear": [
+    0.7639,
+    0.6714,
+    0.6423
+   ]
+  },
+  "dc_front": {
+   "size": [
+    2048,
+    1024
+   ],
+   "hasAlpha": true,
+   "avgAlbedoLinear": [
+    0.1881,
+    0.1867,
+    0.1798
+   ]
+  },
+  "dc_buttons": {
+   "size": [
+    1024,
+    512
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.4613,
+    0.4613,
+    0.4391
+   ]
+  },
+  "dc_back": {
+   "size": [
+    1024,
+    1024
+   ],
+   "hasAlpha": true,
+   "avgAlbedoLinear": [
+    0.1824,
+    0.1824,
+    0.1759
+   ]
+  },
+  "spk_labels": {
+   "size": [
+    1024,
+    256
+   ],
+   "hasAlpha": true,
+   "avgAlbedoLinear": [
+    0.862,
+    0.862,
+    0.846
+   ]
+  },
+  "spk_cone": {
+   "size": [
+    1024,
+    1024
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.0144,
+    0.0144,
+    0.0155
+   ]
+  },
+  "tv_labels": {
+   "size": [
+    2048,
+    1024
+   ],
+   "hasAlpha": true,
+   "avgAlbedoLinear": [
+    0.435,
+    0.4287,
+    0.4158
+   ]
+  },
+  "bb_labels": {
+   "size": [
+    1024,
+    1024
+   ],
+   "hasAlpha": true,
+   "avgAlbedoLinear": [
+    0.3413,
+    0.3513,
+    0.3268
+   ]
+  },
+  "remote_labels": {
+   "size": [
+    1024,
+    1024
+   ],
+   "hasAlpha": true,
+   "avgAlbedoLinear": [
+    0.8458,
+    0.8458,
+    0.8302
+   ]
+  },
+  "tv_grille": {
+   "size": [
+    384,
+    2048
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.0471,
+    0.0499,
+    0.0588
+   ]
+  },
+  "poster_eiffel": {
+   "size": [
+    1448,
+    2048
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.4431,
+    0.4617,
+    0.4183
+   ],
+   "path": "private/poster_eiffel.webp",
+   "private": true
+  },
+  "joy_labels": {
+   "size": [
+    512,
+    1024
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.0418,
+    0.0418,
+    0.0421
+   ]
+  },
+  "cart_label": {
+   "size": [
+    512,
+    640
+   ],
+   "hasAlpha": false,
+   "avgAlbedoLinear": [
+    0.5564,
+    0.4806,
+    0.4249
+   ]
+  },
+  "fan_logo": {
+   "size": [
+    1024,
+    192
+   ],
+   "hasAlpha": true,
+   "avgAlbedoLinear": [
+    0.0092,
+    0.0161,
+    0.0852
+   ]
+  }
+ }
+}
